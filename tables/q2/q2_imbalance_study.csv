@@ -1,0 +1,9 @@
+model,variant,accuracy,macro_f1,recall_>50K,precision_>50K,f1_>50K,FN,FP,pr_auc
+Dummy (majority),none,0.7605,0.432,0.0,0.0,0.0,479,0,0.2395
+Logistic Regression,none,0.8585,0.7892,0.595,0.762,0.6682,194,89,0.7565
+Logistic Regression,class_weight=balanced,0.8275,0.7909,0.8539,0.598,0.7034,70,275,0.7561
+Logistic Regression,oversample minority (train only),0.828,0.7909,0.8497,0.5994,0.7029,72,272,0.7546
+Naive Bayes,none,0.817,0.7708,0.7683,0.5907,0.6679,111,255,0.7092
+Naive Bayes,oversample minority (train only),0.772,0.737,0.8497,0.5145,0.6409,72,384,0.7039
+k-NN,none,0.8505,0.7798,0.5929,0.732,0.6551,195,104,0.7081
+k-NN,oversample minority (train only),0.7935,0.7561,0.8392,0.5447,0.6606,77,336,0.6918

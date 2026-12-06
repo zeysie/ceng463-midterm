@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+model & best\_setting & cv\_macro\_f1\_mean & cv\_macro\_f1\_std & train\_macro\_f1\_mean & n\_settings & search\_seconds \\
+\midrule
+Decision Tree & ccp\_alpha=0.001, criterion=entropy, max\_depth=15, min\_samples\_leaf=1 & 0.7899 & 0.0114 & 0.8225 & 300 & 15.9 \\
+Random Forest & max\_depth=10, max\_features=0.3, n\_estimators=300 & 0.7955 & 0.0118 & 0.8479 & 27 & 31.7 \\
+AdaBoost & estimator\_\_max\_depth=3, learning\_rate=1.0, n\_estimators=800 & 0.8088 & 0.0148 & 0.8344 & 72 & 54.4 \\
+Gradient Boosting & learning\_rate=0.1, max\_depth=4, n\_estimators=200 & 0.8105 & 0.0147 & 0.8705 & 36 & 15.3 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Selected setting per tree-based model (5-fold CV on the training part).}
+\label{tab:q4_tuning_results}
+\end{table}

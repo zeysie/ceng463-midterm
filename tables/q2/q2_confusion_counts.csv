@@ -1,0 +1,5 @@
+model,TN,FP,FN,TP
+Dummy (majority),1521,0,479,0
+Logistic Regression,1432,89,194,285
+Naive Bayes,1266,255,111,368
+k-NN,1417,104,195,284

@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllllllllll}
+\toprule
+row\_id & SalePrice & predicted & residual & residual\_pct & OverallQual & GrLivArea & TotalBsmtSF & YearBuilt & Neighborhood & SaleCondition & GarageArea \\
+\midrule
+1640 & 392000 & 270635 & 121365 & 31 & 8 & 1419 & 1419 & 2007 & StoneBr & Partial & 567 \\
+1699 & 440000 & 339051 & 100949 & 22.9 & 8 & 1976 & 1976 & 2006 & NridgHt & Partial & 908 \\
+44 & 611657 & 514001 & 97656 & 16 & 9 & 2364 & 2330 & 2009 & NridgHt & Partial & 820 \\
+241 & 308030 & 218630 & 89400 & 29 & 7 & 1508 & 1508 & 2009 & Edwards & Partial & 572 \\
+91 & 362500 & 285222 & 77278 & 21.3 & 8 & 2349 & 1231 & 1993 & NoRidge & Normal & 762 \\
+1538 & 311500 & 244716 & 66784 & 21.4 & 7 & 1954 & 798 & 1939 & Crawfor & Normal & 431 \\
+2103 & 276000 & 339723 & -63723 & -23.1 & 8 & 2574 & 1482 & 2007 & CollgCr & Partial & 868 \\
+1763 & 466500 & 527691 & -61191 & -13.1 & 10 & 2633 & 2633 & 2001 & NoRidge & Normal & 804 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{The 8 largest validation residuals of OLS (lowest validation RMSE).}
+\label{tab:q3_large_residuals}
+\end{table}

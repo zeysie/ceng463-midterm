@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llll}
+\toprule
+model & MAE & RMSE & R2 \\
+\midrule
+Dummy (mean) & 59666 & 83030 & -0 \\
+OLS & 16630 & 62995 & 0.424 \\
+Ridge & 16110 & 62983 & 0.425 \\
+Lasso & 15728 & 58578 & 0.502 \\
+Random forest & 16235 & 27603 & 0.889 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Validation metrics (n=586). MAE and RMSE in US dollars; R2 unitless.}
+\label{tab:q3_validation_metrics}
+\end{table}

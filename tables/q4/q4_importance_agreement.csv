@@ -1,0 +1,5 @@
+model,spearman_builtin_vs_permutation,top3_builtin,top3_permutation
+Decision Tree,0.932,"marital-status, capital-gain, education-num","marital-status, education-num, capital-gain"
+Random Forest,0.888,"marital-status, capital-gain, education-num","marital-status, education-num, capital-gain"
+AdaBoost,0.685,"capital-gain, age, capital-loss","marital-status, capital-gain, education-num"
+Gradient Boosting,0.916,"marital-status, education-num, capital-gain","marital-status, capital-gain, education-num"

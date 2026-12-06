@@ -1,0 +1,26 @@
+model,feature,builtin,builtin_rank,perm_mean,perm_std,perm_rank
+AdaBoost,marital-status,0.0697,8.0,0.115,0.0062,1.0
+AdaBoost,capital-gain,0.1976,1.0,0.0682,0.0034,2.0
+AdaBoost,education-num,0.1005,5.0,0.0452,0.006,3.0
+AdaBoost,age,0.1603,2.0,0.0384,0.0057,4.0
+AdaBoost,capital-loss,0.1151,3.0,0.0197,0.0017,5.0
+Decision Tree,marital-status,0.3844,1.0,0.1273,0.0101,1.0
+Decision Tree,education-num,0.1669,3.0,0.0809,0.0071,2.0
+Decision Tree,capital-gain,0.213,2.0,0.0578,0.0039,3.0
+Decision Tree,hours-per-week,0.0614,4.0,0.0174,0.0066,4.0
+Decision Tree,age,0.0579,6.0,0.0164,0.005,5.0
+Gradient Boosting,marital-status,0.3418,1.0,0.0978,0.0065,1.0
+Gradient Boosting,capital-gain,0.1789,3.0,0.0618,0.0032,2.0
+Gradient Boosting,education-num,0.1918,2.0,0.0542,0.0062,3.0
+Gradient Boosting,age,0.0675,4.0,0.0345,0.007,4.0
+Gradient Boosting,occupation,0.048,7.0,0.0207,0.0044,5.0
+Logistic Regression (Q2 reference),marital-status,,,0.1276,0.0098,1.0
+Logistic Regression (Q2 reference),education-num,,,0.068,0.0057,2.0
+Logistic Regression (Q2 reference),capital-gain,,,0.0446,0.0038,3.0
+Logistic Regression (Q2 reference),occupation,,,0.022,0.0062,4.0
+Logistic Regression (Q2 reference),hours-per-week,,,0.0166,0.005,5.0
+Random Forest,marital-status,0.2284,1.0,0.0936,0.0071,1.0
+Random Forest,education-num,0.1722,3.0,0.0782,0.0096,2.0
+Random Forest,capital-gain,0.1849,2.0,0.0646,0.0036,3.0
+Random Forest,age,0.08,5.0,0.0302,0.0035,4.0
+Random Forest,occupation,0.0655,6.0,0.0165,0.0047,5.0

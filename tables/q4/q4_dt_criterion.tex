@@ -1,0 +1,16 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+criterion & best\_cv\_macro\_f1 & std\_at\_best & best\_max\_depth & best\_min\_samples\_leaf & best\_ccp\_alpha & mean\_over\_whole\_grid \\
+\midrule
+entropy & 0.7899 & 0.0114 & 15 & 1 & 0.001 & 0.7717 \\
+gini & 0.7876 & 0.0054 & None & 1 & 0.0005 & 0.7708 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Gini vs entropy: best CV macro-F1 and grid average per criterion.}
+\label{tab:q4_dt_criterion}
+\end{table}

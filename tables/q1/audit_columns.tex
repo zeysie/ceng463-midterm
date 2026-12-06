@@ -1,0 +1,29 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllllllll}
+\toprule
+column & role & type & unique & n\_NaN & n\_question\_mark & pct\_missing\_total & pct\_zero & min & max \\
+\midrule
+age & feature & numeric & 74 & 0 & 0 & 0 & 0 & 17 & 90 \\
+workclass & feature & categorical & 9 & 963 & 1836 & 5.73 &  &  &  \\
+fnlwgt & feature & numeric & 28523 & 0 & 0 & 0 & 0 & 12285 & 1490400 \\
+education & feature & categorical & 16 & 0 & 0 & 0 &  &  &  \\
+education-num & feature & numeric & 16 & 0 & 0 & 0 & 0 & 1 & 16 \\
+marital-status & feature & categorical & 7 & 0 & 0 & 0 &  &  &  \\
+occupation & feature & categorical & 15 & 966 & 1843 & 5.75 &  &  &  \\
+relationship & feature & categorical & 6 & 0 & 0 & 0 &  &  &  \\
+race & feature & categorical & 5 & 0 & 0 & 0 &  &  &  \\
+sex & feature & categorical & 2 & 0 & 0 & 0 &  &  &  \\
+capital-gain & feature & numeric & 123 & 0 & 0 & 0 & 91.7 & 0 & 99999 \\
+capital-loss & feature & numeric & 99 & 0 & 0 & 0 & 95.3 & 0 & 4356 \\
+hours-per-week & feature & numeric & 96 & 0 & 0 & 0 & 0 & 1 & 99 \\
+native-country & feature & categorical & 42 & 274 & 583 & 1.75 &  &  &  \\
+income & target & categorical & 4 & 0 & 0 & 0 &  &  &  \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Column-level audit of the raw Adult data.}
+\label{tab:audit_columns}
+\end{table}

@@ -1,0 +1,12 @@
+weight_on_criterion,performance,robustness,interpretability,cost,complexity
+0.0,Naive Bayes,Logistic Regression,Gradient Boosting,Gradient Boosting,Gradient Boosting
+0.1,Naive Bayes,Logistic Regression,Gradient Boosting,Gradient Boosting,Gradient Boosting
+0.2,Naive Bayes,Gradient Boosting,Gradient Boosting,Gradient Boosting,Logistic Regression
+0.3,Naive Bayes,Gradient Boosting,Logistic Regression,Logistic Regression,Logistic Regression
+0.4,Gradient Boosting,Gradient Boosting,Decision Tree,Logistic Regression,Logistic Regression
+0.5,Gradient Boosting,Naive Bayes,Decision Tree,Logistic Regression,Logistic Regression
+0.6,Gradient Boosting,Naive Bayes,Decision Tree,Naive Bayes,Logistic Regression
+0.7,Gradient Boosting,Naive Bayes,Decision Tree,Naive Bayes,Logistic Regression
+0.8,Gradient Boosting,Naive Bayes,Decision Tree,Naive Bayes,Logistic Regression
+0.9,Gradient Boosting,Naive Bayes,Decision Tree,Naive Bayes,Logistic Regression
+1.0,Gradient Boosting,Naive Bayes,Decision Tree,Naive Bayes,Logistic Regression

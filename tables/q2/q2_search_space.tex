@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lll}
+\toprule
+model & hyperparameter & values searched \\
+\midrule
+Logistic Regression & C & 0.01, 0.1, 1, 10, 100 \\
+Logistic Regression & class\_weight & None, balanced \\
+Naive Bayes & representation & min-max, binned (5 quantile bins) \\
+Naive Bayes & alpha & 0.01, 0.1, 0.5, 1.0, 2.0, 5.0 \\
+k-NN & n\_neighbors & 5, 11, 21, 41, 81 \\
+k-NN & weights & uniform, distance \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Search spaces (same 5-fold stratified CV on the training part for every model).}
+\label{tab:q2_search_space}
+\end{table}

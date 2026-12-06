@@ -1,0 +1,17 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lll}
+\toprule
+permuted & macro\_f1\_drop & std \\
+\midrule
+marital-status & 0.0924 & 0.0068 \\
+relationship & 0.0124 & 0.0031 \\
+marital-status + relationship (jointly) & 0.1105 & 0.008 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Case 2: correlated predictors. The joint drop exceeds the sum of the individual drops' share of the signal when the model can substitute one for the other.}
+\label{tab:q4_pitfall_correlated}
+\end{table}

@@ -1,0 +1,5 @@
+model,best_setting,cv_macro_f1_mean,cv_macro_f1_std,train_macro_f1_mean,n_settings,search_seconds
+Decision Tree,"ccp_alpha=0.001, criterion=entropy, max_depth=15, min_samples_leaf=1",0.7899,0.0114,0.8225,300,15.9
+Random Forest,"max_depth=10, max_features=0.3, n_estimators=300",0.7955,0.0118,0.8479,27,31.7
+AdaBoost,"estimator__max_depth=3, learning_rate=1.0, n_estimators=800",0.8088,0.0148,0.8344,72,54.4
+Gradient Boosting,"learning_rate=0.1, max_depth=4, n_estimators=200",0.8105,0.0147,0.8705,36,15.3

@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllll}
+\toprule
+profile & winner & score & runner\_up & ranking \\
+\midrule
+base & Gradient Boosting & 0.656 & Logistic Regression & Gradient Boosting > Logistic Regression > AdaBoost > Naive Bayes > Decision Tree > Random Forest \\
+equal & Naive Bayes & 0.7 & Logistic Regression & Naive Bayes > Logistic Regression > Gradient Boosting > Decision Tree > AdaBoost > Random Forest \\
+accuracy-first & Gradient Boosting & 0.839 & AdaBoost & Gradient Boosting > AdaBoost > Logistic Regression > Random Forest > Decision Tree > Naive Bayes \\
+interpretability-first & Logistic Regression & 0.694 & Decision Tree & Logistic Regression > Decision Tree > Naive Bayes > Gradient Boosting > Random Forest > AdaBoost \\
+cost-first & Logistic Regression & 0.745 & Naive Bayes & Logistic Regression > Naive Bayes > Decision Tree > Gradient Boosting > AdaBoost > Random Forest \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Winner under alternative weight profiles.}
+\label{tab:q5_sensitivity_profiles}
+\end{table}

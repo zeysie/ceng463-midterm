@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllll}
+\toprule
+model & TN & FP & FN & TP \\
+\midrule
+Dummy (majority) & 1521 & 0 & 479 & 0 \\
+Logistic Regression & 1432 & 89 & 194 & 285 \\
+Naive Bayes & 1266 & 255 & 111 & 368 \\
+k-NN & 1417 & 104 & 195 & 284 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Confusion counts on the validation part (positive class = >50K).}
+\label{tab:q2_confusion_counts}
+\end{table}

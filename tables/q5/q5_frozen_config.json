@@ -1,0 +1,21 @@
+{
+  "seed": 30,
+  "split": "60/20/20 stratified, fitted on the training part only",
+  "selection_rule": "highest weighted min-max score; base weights, criteria computed on training-CV, validation and cost measurements (no test information)",
+  "weights": {
+    "performance": 0.4,
+    "robustness": 0.2,
+    "interpretability": 0.15,
+    "cost": 0.15,
+    "complexity": 0.1
+  },
+  "selected_model": "Gradient Boosting",
+  "settings": {
+    "Logistic Regression": "C=1, class_weight=None",
+    "Naive Bayes": "alpha=0.1, prep=binned (5 quantile bins)",
+    "Decision Tree": "ccp_alpha=0.001, criterion=entropy, max_depth=15, min_samples_leaf=1",
+    "Random Forest": "max_depth=10, max_features=0.3, n_estimators=300",
+    "AdaBoost": "estimator__max_depth=3, learning_rate=1.0, n_estimators=800",
+    "Gradient Boosting": "learning_rate=0.1, max_depth=4, n_estimators=200"
+  }
+}

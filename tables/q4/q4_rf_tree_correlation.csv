@@ -1,0 +1,5 @@
+max_features,n_trees,mean_tree_correlation,mean_single_tree_macro_f1,forest_macro_f1
+sqrt,300,0.6855,0.7306,0.7893
+0.3,300,0.7591,0.7669,0.804
+0.6,300,0.7802,0.7731,0.7979
+1.0,300,0.7862,0.7739,0.7985

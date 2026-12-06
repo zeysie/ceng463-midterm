@@ -1,0 +1,7 @@
+model,val_accuracy,val_macro_f1,val_roc_auc,val_pr_auc,fit_seconds,predict_ms_per_1000_rows
+Logistic Regression,0.8585,0.7892,0.9123,0.7565,0.1026,5.5957
+Naive Bayes,0.817,0.7708,0.8895,0.7092,0.0424,6.9364
+Decision Tree,0.8605,0.7979,0.902,0.7425,0.1023,5.8254
+Random Forest,0.8705,0.804,0.9219,0.8138,4.3009,63.2114
+AdaBoost,0.8665,0.8041,0.9236,0.8127,7.1599,175.8209
+Gradient Boosting,0.873,0.8141,0.9283,0.8303,1.9744,15.1924

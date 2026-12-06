@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllllllll}
+\toprule
+model & cv\_macro\_f1 & cv\_std & train\_macro\_f1 & val\_accuracy & val\_macro\_f1 & val\_roc\_auc & val\_pr\_auc & fit\_seconds & predict\_ms\_per\_1000\_rows \\
+\midrule
+Logistic Regression (Q2 reference) & 0.7884 & 0.0071 & 0.7924 & 0.8585 & 0.7892 & 0.9123 & 0.7565 & 0.0471 & 2.469 \\
+Decision Tree & 0.7899 & 0.0114 & 0.8186 & 0.8605 & 0.7979 & 0.902 & 0.7425 & 0.0515 & 2.552 \\
+Random Forest & 0.7955 & 0.0118 & 0.8382 & 0.8705 & 0.804 & 0.9219 & 0.8138 & 2.333 & 30.21 \\
+AdaBoost & 0.8088 & 0.0148 & 0.8271 & 0.8665 & 0.8041 & 0.9236 & 0.8127 & 3.432 & 67.85 \\
+Gradient Boosting & 0.8105 & 0.0147 & 0.8641 & 0.873 & 0.8141 & 0.9283 & 0.8303 & 1.019 & 5.771 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Validation comparison (fit time and inference time include preprocessing; single run on this machine).}
+\label{tab:q4_comparison}
+\end{table}

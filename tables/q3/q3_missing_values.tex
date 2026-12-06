@@ -1,0 +1,41 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllllll}
+\toprule
+column & type & unique & n\_missing & pct\_missing & min & max & skew \\
+\midrule
+PoolQC & categorical & 4 & 2914 & 99.62 &  &  &  \\
+MiscFeature & categorical & 4 & 2820 & 96.41 &  &  &  \\
+Alley & categorical & 2 & 2727 & 93.23 &  &  &  \\
+Fence & categorical & 4 & 2354 & 80.48 &  &  &  \\
+MasVnrType & categorical & 4 & 1774 & 60.65 &  &  &  \\
+FireplaceQu & categorical & 5 & 1422 & 48.62 &  &  &  \\
+LotFrontage & numeric & 128 & 490 & 16.75 & 21 & 313 & 1.11 \\
+GarageQual & categorical & 5 & 159 & 5.44 &  &  &  \\
+GarageCond & categorical & 5 & 159 & 5.44 &  &  &  \\
+GarageYrBlt & numeric & 103 & 159 & 5.44 & 1895 & 2207 & -0.38 \\
+GarageFinish & categorical & 3 & 159 & 5.44 &  &  &  \\
+GarageType & categorical & 6 & 157 & 5.37 &  &  &  \\
+BsmtExposure & categorical & 4 & 83 & 2.84 &  &  &  \\
+BsmtFinType2 & categorical & 6 & 81 & 2.77 &  &  &  \\
+BsmtCond & categorical & 5 & 80 & 2.74 &  &  &  \\
+BsmtQual & categorical & 5 & 80 & 2.74 &  &  &  \\
+BsmtFinType1 & categorical & 6 & 80 & 2.74 &  &  &  \\
+MasVnrArea & numeric & 442 & 23 & 0.79 & 0 & 1600 & 2.57 \\
+BsmtFullBath & numeric & 4 & 2 & 0.07 & 0 & 3 & 0.62 \\
+BsmtHalfBath & numeric & 3 & 2 & 0.07 & 0 & 2 & 3.97 \\
+BsmtFinSF1 & numeric & 991 & 1 & 0.03 & 0 & 2288 & 0.82 \\
+BsmtFinSF2 & numeric & 274 & 1 & 0.03 & 0 & 1526 & 4.14 \\
+Electrical & categorical & 5 & 1 & 0.03 &  &  &  \\
+TotalBsmtSF & numeric & 1053 & 1 & 0.03 & 0 & 3206 & 0.4 \\
+BsmtUnfSF & numeric & 1136 & 1 & 0.03 & 0 & 2336 & 0.93 \\
+GarageArea & numeric & 599 & 1 & 0.03 & 0 & 1488 & 0.21 \\
+GarageCars & numeric & 6 & 1 & 0.03 & 0 & 5 & -0.22 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Columns with missing values (categorical NA = feature absent).}
+\label{tab:q3_missing_values}
+\end{table}

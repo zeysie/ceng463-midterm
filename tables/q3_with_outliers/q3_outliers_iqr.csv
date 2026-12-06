@@ -1,0 +1,13 @@
+column,n_outliers_IQR,pct
+OverallCond,151,8.6
+LotFrontage,120,6.8
+MasVnrArea,119,6.8
+OpenPorchSF,95,5.4
+LotArea,80,4.6
+TotalBsmtSF,69,3.9
+BedroomAbvGr,55,3.1
+GrLivArea,51,2.9
+WoodDeckSF,36,2.0
+TotRmsAbvGrd,34,1.9
+1stFlrSF,29,1.6
+BsmtUnfSF,28,1.6

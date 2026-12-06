@@ -1,0 +1,17 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllll}
+\toprule
+model & n\_features & n\_nonzero & L2\_norm & max\_abs\_coef & largest\_5 \\
+\midrule
+OLS & 286 & 286 & 0.823 & 0.287 & Functional\_infrequent\_sklearn (-0.287), MSZoning\_C (all) (-0.205), HeatingQC\_infrequent\_sklearn (-0.203), Exterior2nd\_CmentBd (+0.166), Exterior1st\_AsbShng (-0.163) \\
+Ridge & 286 & 286 & 0.229 & 0.087 & OverallQual (+0.087), GrLivArea (+0.065), OverallCond (+0.046), 1stFlrSF (+0.045), YearBuilt (+0.043) \\
+Lasso & 286 & 98 & 0.394 & 0.247 & Functional\_infrequent\_sklearn (-0.247), GrLivArea (+0.125), MSZoning\_C (all) (-0.117), OverallQual (+0.095), Neighborhood\_Crawfor (+0.079) \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Coefficient size and sparsity (fitted on training data; log-price scale).}
+\label{tab:q3_coef_summary}
+\end{table}

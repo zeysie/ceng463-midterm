@@ -1,0 +1,5 @@
+procedure,status,cv_macro_f1_mean,cv_macro_f1_std
+A: preprocessing fitted inside each fold,VALID,0.7884,0.0071
+A: preprocessing fitted on all rows first,INVALID (demo only),0.7863,0.0068
+B: top-20 of 1000 noise features chosen inside each fold,VALID,0.4854,0.0477
+B: top-20 of 1000 noise features chosen on all rows,INVALID (demo only),0.6912,0.0245

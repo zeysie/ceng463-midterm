@@ -1,0 +1,4 @@
+part,n_rows,positive_rate
+train,6000,0.2393
+validation,2000,0.2395
+test,2000,0.2395

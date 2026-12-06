@@ -1,0 +1,27 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllll}
+\toprule
+feature & builtin\_importance & builtin\_rank & permutation\_mean & permutation\_rank \\
+\midrule
+marital-status & 0.2088 & 1 & 0.0876 & 1 \\
+capital-gain & 0.1798 & 2 & 0.0635 & 3 \\
+education-num & 0.1622 & 3 & 0.0744 & 2 \\
+relationship & 0.1093 & 4 & 0.0161 & 5 \\
+age & 0.0768 & 5 & 0.0293 & 4 \\
+occupation & 0.062 & 6 & 0.0112 & 8 \\
+hours-per-week & 0.056 & 7 & 0.0135 & 7 \\
+noise & 0.0426 & 8 & 0.0003 & 12 \\
+capital-loss & 0.0387 & 9 & 0.0145 & 6 \\
+workclass & 0.0292 & 10 & -0.0045 & 13 \\
+native-country & 0.0162 & 11 & 0.0008 & 11 \\
+sex & 0.0098 & 12 & 0.0015 & 9 \\
+race & 0.0087 & 13 & 0.001 & 10 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Case 1: random-noise column added to the data. Impurity importance rewards it, permutation importance on validation data does not.}
+\label{tab:q4_pitfall_noise}
+\end{table}

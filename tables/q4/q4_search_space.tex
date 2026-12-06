@@ -1,0 +1,27 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lll}
+\toprule
+model & hyperparameter & values searched \\
+\midrule
+Decision Tree & criterion & gini, entropy \\
+Decision Tree & max\_depth & 3, 5, 7, 10, 15, None \\
+Decision Tree & min\_samples\_leaf & 1, 5, 10, 20, 50 \\
+Decision Tree & ccp\_alpha & 0.0, 0.0005, 0.001, 0.002, 0.005 \\
+Random Forest & n\_estimators & 50, 100, 300 \\
+Random Forest & max\_depth & 5, 10, None \\
+Random Forest & max\_features & sqrt, 0.3, 1.0 \\
+AdaBoost & n\_estimators & 25, 50, 100, 200, 400, 800 \\
+AdaBoost & learning\_rate & 0.01, 0.1, 0.5, 1.0 \\
+AdaBoost & estimator\_\_max\_depth & 1, 2, 3 \\
+Gradient Boosting & n\_estimators & 50, 100, 200, 400 \\
+Gradient Boosting & learning\_rate & 0.03, 0.1, 0.3 \\
+Gradient Boosting & max\_depth & 2, 3, 4 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Search spaces for the tree-based models (5-fold stratified CV, macro-F1).}
+\label{tab:q4_search_space}
+\end{table}

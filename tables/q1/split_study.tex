@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllll}
+\toprule
+test\_size & n\_test & method & mean\_dev & max\_dev \\
+\midrule
+0.01 & 100 & random & 0.03166 & 0.1006 \\
+0.01 & 100 & stratified & 0.0006 & 0.0006 \\
+0.05 & 500 & random & 0.01556 & 0.0566 \\
+0.05 & 500 & stratified & 0.0006 & 0.0006 \\
+0.2 & 2000 & random & 0.00698 & 0.0266 \\
+0.2 & 2000 & stratified & 0.0001 & 0.0001 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Absolute deviation of the positive-class rate in the test part from the full data (0.239); 100 random seeds per cell.}
+\label{tab:split_study}
+\end{table}

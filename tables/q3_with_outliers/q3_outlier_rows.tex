@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllll}
+\toprule
+row\_id & GrLivArea & SaleCondition & OverallQual & SalePrice & action \\
+\midrule
+1498 & 5642 & Partial & 10 & 160000 & kept \\
+1760 & 4476 & Abnorml & 10 & 745000 & kept \\
+1767 & 4316 & Normal & 10 & 755000 & kept \\
+2180 & 5095 & Partial & 10 & 183850 & kept \\
+2181 & 4676 & Partial & 10 & 184750 & kept \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Houses with GrLivArea above 4000 sq ft (documented outliers; the rule uses a predictor, not the price).}
+\label{tab:q3_outlier_rows}
+\end{table}

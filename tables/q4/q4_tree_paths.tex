@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llll}
+\toprule
+path & n\_train & p(>50K) & predicts \\
+\midrule
+NOT marital-status\_Married-civ-spouse AND capital-gain <= 8028.5 AND education-num <= 12.5 & 2545 & 0.022 & <=50K \\
+marital-status\_Married-civ-spouse AND capital-gain <= 5095.5 AND education-num <= 10.5 & 1634 & 0.272 & <=50K \\
+marital-status\_Married-civ-spouse AND capital-gain <= 5095.5 AND education-num > 10.5 & 873 & 0.635 & >50K \\
+NOT marital-status\_Married-civ-spouse AND capital-gain <= 8028.5 AND education-num > 12.5 & 662 & 0.142 & <=50K \\
+marital-status\_Married-civ-spouse AND capital-gain > 5095.5 & 233 & 1 & >50K \\
+NOT marital-status\_Married-civ-spouse AND capital-gain > 8028.5 & 53 & 1 & >50K \\
+\bottomrule
+\end{tabular}%
+}
+\caption{All leaves (decision paths) of the depth-3 tree.}
+\label{tab:q4_tree_paths}
+\end{table}

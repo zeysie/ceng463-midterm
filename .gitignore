@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# datasets are not stored in the repository (see README for how to get them)
+data/

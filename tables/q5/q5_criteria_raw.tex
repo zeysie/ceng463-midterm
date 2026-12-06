@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+index & cv\_macro\_f1 & retained\_fraction\_under\_missingness & interpretability\_score\_1to5 & fit\_seconds & predict\_ms\_per\_1000 & n\_tuned\_hyperparameters \\
+\midrule
+Logistic Regression & 0.7884 & 0.9272 & 4 & 0.1026 & 5.596 & 2 \\
+Naive Bayes & 0.7608 & 0.949 & 3 & 0.0424 & 6.936 & 2 \\
+Decision Tree & 0.7899 & 0.924 & 5 & 0.1023 & 5.825 & 4 \\
+Random Forest & 0.7955 & 0.9305 & 2 & 4.301 & 63.21 & 3 \\
+AdaBoost & 0.8088 & 0.9403 & 1 & 7.16 & 175.8 & 3 \\
+Gradient Boosting & 0.8105 & 0.9414 & 1 & 1.974 & 15.19 & 3 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Raw criterion values per candidate (cost = mean log10 of fit seconds and inference ms; lower is better).}
+\label{tab:q5_criteria_raw}
+\end{table}

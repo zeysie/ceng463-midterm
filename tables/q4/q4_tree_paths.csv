@@ -1,0 +1,7 @@
+path,n_train,p(>50K),predicts
+NOT marital-status_Married-civ-spouse AND capital-gain <= 8028.5 AND education-num <= 12.5,2545,0.022,<=50K
+marital-status_Married-civ-spouse AND capital-gain <= 5095.5 AND education-num <= 10.5,1634,0.272,<=50K
+marital-status_Married-civ-spouse AND capital-gain <= 5095.5 AND education-num > 10.5,873,0.635,>50K
+NOT marital-status_Married-civ-spouse AND capital-gain <= 8028.5 AND education-num > 12.5,662,0.142,<=50K
+marital-status_Married-civ-spouse AND capital-gain > 5095.5,233,1.0,>50K
+NOT marital-status_Married-civ-spouse AND capital-gain > 8028.5,53,1.0,>50K

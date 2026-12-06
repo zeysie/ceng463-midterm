@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llll}
+\toprule
+procedure & status & cv\_macro\_f1\_mean & cv\_macro\_f1\_std \\
+\midrule
+A: preprocessing fitted inside each fold & VALID & 0.7884 & 0.0071 \\
+A: preprocessing fitted on all rows first & INVALID (demo only) & 0.7863 & 0.0068 \\
+B: top-20 of 1000 noise features chosen inside each fold & VALID & 0.4854 & 0.0477 \\
+B: top-20 of 1000 noise features chosen on all rows & INVALID (demo only) & 0.6912 & 0.0245 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{5-fold CV macro-F1: valid pipeline vs deliberately invalid procedure.}
+\label{tab:leakage_demo}
+\end{table}

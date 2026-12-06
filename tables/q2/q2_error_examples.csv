@@ -1,0 +1,13 @@
+row_id,error_type,age,education-num,marital-status,occupation,hours-per-week,capital-gain,sex,p(>50K)
+38482,false negative (true >50K),20,8,Never-married,Other-service,35,0,Male,0.002
+39117,false negative (true >50K),25,4,Married-civ-spouse,Farming-fishing,50,0,Male,0.021
+26664,false negative (true >50K),73,9,Widowed,,22,0,Female,0.031
+8970,false negative (true >50K),55,9,Divorced,Adm-clerical,40,0,Female,0.031
+36402,false negative (true >50K),51,10,Divorced,Sales,38,0,Female,0.033
+46829,false negative (true >50K),36,10,Divorced,,40,0,Female,0.034
+20167,false positive (true <=50K),63,14,Married-civ-spouse,Farming-fishing,50,41310,Male,1.0
+17033,false positive (true <=50K),20,10,Never-married,,10,34095,Male,0.998
+106,false positive (true <=50K),17,6,Never-married,,32,34095,Female,0.994
+10486,false positive (true <=50K),52,14,Married-civ-spouse,Exec-managerial,40,5013,Male,0.975
+9833,false positive (true <=50K),56,16,Married-civ-spouse,Prof-specialty,40,2885,Male,0.972
+34835,false positive (true <=50K),32,12,Married-civ-spouse,Exec-managerial,70,0,Male,0.934

@@ -1,0 +1,17 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llll}
+\toprule
+part & n\_rows & mean\_price & median\_price \\
+\midrule
+train & 1758 & 180792 & 160000 \\
+validation & 586 & 181550 & 160500 \\
+test & 586 & 180054 & 160250 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Partition sizes and price levels (stratified on price deciles, seed 30).}
+\label{tab:q3_partitions}
+\end{table}

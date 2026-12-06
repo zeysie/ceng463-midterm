@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllll}
+\toprule
+model & best\_setting & cv\_macro\_f1\_mean & cv\_macro\_f1\_std & n\_settings & search\_seconds \\
+\midrule
+Dummy (majority) & none & 0.432 & 0.0001 & 1 & 2.8 \\
+Logistic Regression & C=1, class\_weight=None & 0.7884 & 0.0071 & 10 & 3.1 \\
+Naive Bayes & alpha=0.1, prep=binned (5 quantile bins) & 0.7608 & 0.009 & 12 & 0.4 \\
+k-NN & n\_neighbors=21, weights=uniform & 0.7694 & 0.0097 & 10 & 1.7 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Selected setting per model (selection metric: macro-F1, 5-fold CV on training part).}
+\label{tab:q2_tuning_results}
+\end{table}

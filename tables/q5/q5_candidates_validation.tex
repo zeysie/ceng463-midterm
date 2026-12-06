@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+model & val\_accuracy & val\_macro\_f1 & val\_roc\_auc & val\_pr\_auc & fit\_seconds & predict\_ms\_per\_1000\_rows \\
+\midrule
+Logistic Regression & 0.8585 & 0.7892 & 0.9123 & 0.7565 & 0.1026 & 5.596 \\
+Naive Bayes & 0.817 & 0.7708 & 0.8895 & 0.7092 & 0.0424 & 6.936 \\
+Decision Tree & 0.8605 & 0.7979 & 0.902 & 0.7425 & 0.1023 & 5.825 \\
+Random Forest & 0.8705 & 0.804 & 0.9219 & 0.8138 & 4.301 & 63.21 \\
+AdaBoost & 0.8665 & 0.8041 & 0.9236 & 0.8127 & 7.16 & 175.8 \\
+Gradient Boosting & 0.873 & 0.8141 & 0.9283 & 0.8303 & 1.974 & 15.19 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Frozen candidates fitted on the training part: validation metrics and cost.}
+\label{tab:q5_candidates_validation}
+\end{table}

@@ -1,0 +1,16 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llll}
+\toprule
+curve & value & train\_RMSE & cv\_val\_RMSE \\
+\midrule
+OLS n\_features & 160 & 17911 & 21660 \\
+tree max\_depth & 7 & 18830 & 34729 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Setting with the lowest cross-validated RMSE on each complexity curve.}
+\label{tab:q3_complexity_best}
+\end{table}

@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllllllllll}
+\toprule
+row\_id & SalePrice & predicted & residual & residual\_pct & OverallQual & GrLivArea & TotalBsmtSF & YearBuilt & Neighborhood & SaleCondition & GarageArea \\
+\midrule
+2180 & 183850 & 390873 & -207023 & -112.6 & 10 & 5095 & 5095 & 2008 & Edwards & Partial & 1154 \\
+1637 & 591587 & 401653 & 189934 & 32.1 & 9 & 2338 & 2660 & 2006 & StoneBr & Partial & 1110 \\
+2737 & 415000 & 238624 & 176376 & 42.5 & 6 & 3672 & 1836 & 1935 & Edwards & Normal & 836 \\
+2445 & 625000 & 451783 & 173217 & 27.7 & 10 & 3627 & 1930 & 1995 & NoRidge & Normal & 807 \\
+1063 & 615000 & 448250 & 166750 & 27.1 & 10 & 2470 & 2535 & 2003 & NridgHt & Normal & 789 \\
+456 & 552000 & 444495 & 107505 & 19.5 & 10 & 2492 & 2492 & 2004 & NridgHt & Abnorml & 949 \\
+423 & 555000 & 451127 & 103873 & 18.7 & 10 & 2402 & 3094 & 2008 & NridgHt & Normal & 672 \\
+1699 & 440000 & 345554 & 94446 & 21.5 & 8 & 1976 & 1976 & 2006 & NridgHt & Partial & 908 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{The 8 largest validation residuals of Random forest (lowest validation RMSE).}
+\label{tab:q3_large_residuals}
+\end{table}

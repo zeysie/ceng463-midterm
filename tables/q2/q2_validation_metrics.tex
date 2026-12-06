@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllll}
+\toprule
+model & accuracy & macro\_f1 & roc\_auc & pr\_auc \\
+\midrule
+Dummy (majority) & 0.7605 & 0.432 & 0.5 & 0.2395 \\
+Logistic Regression & 0.8585 & 0.7892 & 0.9123 & 0.7565 \\
+Naive Bayes & 0.817 & 0.7708 & 0.8895 & 0.7092 \\
+k-NN & 0.8505 & 0.7798 & 0.894 & 0.7081 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Validation metrics (n=2000, positive rate 0.239). PR-AUC of a no-skill model equals the positive rate.}
+\label{tab:q2_validation_metrics}
+\end{table}

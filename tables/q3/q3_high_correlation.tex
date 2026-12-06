@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllll}
+\toprule
+feature\_1 & feature\_2 & pearson\_r & r\_with\_price\_1 & r\_with\_price\_2 \\
+\midrule
+GarageCars & GarageArea & 0.895 & 0.651 & 0.647 \\
+YearBuilt & GarageYrBlt & 0.848 & 0.583 & 0.547 \\
+GrLivArea & TotRmsAbvGrd & 0.814 & 0.718 & 0.497 \\
+TotalBsmtSF & 1stFlrSF & 0.793 & 0.665 & 0.644 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Predictor pairs with |r| >= 0.7 (training part).}
+\label{tab:q3_high_correlation}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lll}
+\toprule
+index & SalePrice (\$) & log(1+SalePrice) \\
+\midrule
+mean & 180792 & 12.02 \\
+median & 160000 & 11.98 \\
+std & 79672 & 0.405 \\
+skewness & 1.771 & 0.035 \\
+excess kurtosis & 5.496 & 1.337 \\
+min & 12789 & 9.456 \\
+1st percentile & 62003 & 11.04 \\
+99th percentile & 459348 & 13.04 \\
+max & 755000 & 13.53 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Target distribution on the training part.}
+\label{tab:q3_target_stats}
+\end{table}

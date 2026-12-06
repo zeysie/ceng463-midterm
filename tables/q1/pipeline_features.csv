@@ -1,0 +1,4 @@
+item,count,columns
+numeric input columns,5,"age, education-num, capital-gain, capital-loss, hours-per-week"
+categorical input columns,7,"workclass, marital-status, occupation, relationship, race, sex, native-country"
+features after encoding (fitted on train),85,

@@ -1,0 +1,4 @@
+part,n_rows,mean_price,median_price
+train,1758,180792.0,160000.0
+validation,586,181550.0,160500.0
+test,586,180054.0,160250.0

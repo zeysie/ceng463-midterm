@@ -1,0 +1,17 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lll}
+\toprule
+item & count & columns \\
+\midrule
+numeric input columns & 5 & age, education-num, capital-gain, capital-loss, hours-per-week \\
+categorical input columns & 7 & workclass, marital-status, occupation, relationship, race, sex, native-country \\
+features after encoding (fitted on train) & 85 &  \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Columns entering and leaving the preprocessing pipeline.}
+\label{tab:pipeline_features}
+\end{table}

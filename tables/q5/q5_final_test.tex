@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllllllllllll}
+\toprule
+model & selected & accuracy & macro\_f1 & macro\_f1\_ci95\_low & macro\_f1\_ci95\_high & roc\_auc & pr\_auc & precision\_>50K & recall\_>50K & TN & FP & FN & TP \\
+\midrule
+Logistic Regression & False & 0.866 & 0.8051 & 0.7838 & 0.8258 & 0.9125 & 0.7672 & 0.7618 & 0.6409 & 1425 & 96 & 172 & 307 \\
+Naive Bayes & False & 0.7955 & 0.7487 & 0.7281 & 0.7693 & 0.8761 & 0.6554 & 0.5532 & 0.7599 & 1227 & 294 & 115 & 364 \\
+Decision Tree & False & 0.861 & 0.801 & 0.7798 & 0.8216 & 0.9026 & 0.7471 & 0.7376 & 0.6514 & 1410 & 111 & 167 & 312 \\
+Random Forest & False & 0.8625 & 0.7904 & 0.7683 & 0.8118 & 0.9242 & 0.8119 & 0.7931 & 0.5762 & 1449 & 72 & 203 & 276 \\
+AdaBoost & False & 0.871 & 0.813 & 0.7921 & 0.8323 & 0.9159 & 0.805 & 0.7715 & 0.6555 & 1428 & 93 & 165 & 314 \\
+Gradient Boosting & True & 0.867 & 0.8023 & 0.7805 & 0.8237 & 0.9271 & 0.8212 & 0.7825 & 0.6159 & 1439 & 82 & 184 & 295 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Final test metrics (n=2000), evaluated once; 95\% bootstrap CI over test examples.}
+\label{tab:q5_final_test}
+\end{table}

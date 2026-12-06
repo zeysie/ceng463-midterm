@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllllll}
+\toprule
+sample & comparison & resamples & diff\_macro\_f1 & ci95\_low & ci95\_high & share\_resamples\_ref\_better & ci\_excludes\_0 \\
+\midrule
+test (n=2000) & Gradient Boosting minus Logistic Regression & 5000 & -0.0028 & -0.0192 & 0.0131 & 0.3698 & False \\
+test (n=2000) & Gradient Boosting minus Naive Bayes & 5000 & 0.0536 & 0.0287 & 0.078 & 1 & True \\
+test (n=2000) & Gradient Boosting minus Decision Tree & 5000 & 0.0013 & -0.0158 & 0.0182 & 0.5644 & False \\
+test (n=2000) & Gradient Boosting minus Random Forest & 5000 & 0.0119 & -0.0021 & 0.026 & 0.9552 & False \\
+test (n=2000) & Gradient Boosting minus AdaBoost & 5000 & -0.0107 & -0.0251 & 0.0038 & 0.0748 & False \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Paired bootstrap on the test part: Gradient Boosting minus each other model (informational; nothing was tuned on it).}
+\label{tab:q5_test_paired_bootstrap}
+\end{table}

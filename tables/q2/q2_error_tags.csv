@@ -1,0 +1,11 @@
+group,n_rows,error_rate,FN,FP
+ALL validation rows,2000,0.1415,194,89
+married (Married-civ-spouse),916,0.2511,151,79
+capital-gain > 0,159,0.1635,6,20
+hours-per-week >= 45,553,0.2152,78,41
+hours-per-week < 35,352,0.0483,9,8
+age < 30,598,0.0468,14,14
+age >= 50,444,0.1937,52,34
+education-num >= 13 (bachelor+),480,0.1958,42,52
+occupation missing,136,0.1029,8,6
+sex = Female,661,0.0605,33,7

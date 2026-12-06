@@ -1,0 +1,14 @@
+feature,builtin_importance,builtin_rank,permutation_mean,permutation_rank
+marital-status,0.2088,1.0,0.0876,1.0
+capital-gain,0.1798,2.0,0.0635,3.0
+education-num,0.1622,3.0,0.0744,2.0
+relationship,0.1093,4.0,0.0161,5.0
+age,0.0768,5.0,0.0293,4.0
+occupation,0.062,6.0,0.0112,8.0
+hours-per-week,0.056,7.0,0.0135,7.0
+noise,0.0426,8.0,0.0003,12.0
+capital-loss,0.0387,9.0,0.0145,6.0
+workclass,0.0292,10.0,-0.0045,13.0
+native-country,0.0162,11.0,0.0008,11.0
+sex,0.0098,12.0,0.0015,9.0
+race,0.0087,13.0,0.001,10.0

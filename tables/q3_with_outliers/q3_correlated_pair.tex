@@ -1,0 +1,17 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lll}
+\toprule
+model & GarageCars & GarageArea \\
+\midrule
+OLS & 0.0248 & 0.0045 \\
+Ridge & 0.0232 & 0.0057 \\
+Lasso & 0.0262 & 0.0046 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Coefficients of two highly correlated predictors (GarageCars, GarageArea; r = 0.90).}
+\label{tab:q3_correlated_pair}
+\end{table}

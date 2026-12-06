@@ -1,0 +1,26 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lll}
+\toprule
+column & n\_outliers\_IQR & pct \\
+\midrule
+OverallCond & 149 & 8.5 \\
+MasVnrArea & 114 & 6.5 \\
+OpenPorchSF & 104 & 5.9 \\
+LotFrontage & 82 & 4.7 \\
+LotArea & 77 & 4.4 \\
+GrLivArea & 53 & 3 \\
+BedroomAbvGr & 49 & 2.8 \\
+BsmtUnfSF & 32 & 1.8 \\
+WoodDeckSF & 31 & 1.8 \\
+TotRmsAbvGrd & 27 & 1.5 \\
+1stFlrSF & 22 & 1.3 \\
+TotalBsmtSF & 20 & 1.1 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Numeric columns with most outliers by the 1.5 x IQR rule (training part).}
+\label{tab:q3_outliers_iqr}
+\end{table}

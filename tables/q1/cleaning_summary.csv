@@ -1,0 +1,5 @@
+step,rows_before,rows_after,detail
+merge label spellings,48842,48842,4 to 2 label values
+drop duplicate rows,48842,48790,52 rows removed
+stratified subsample,48790,10000,seed 30
+drop columns,10000,10000,"education, fnlwgt"

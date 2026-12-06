@@ -1,0 +1,10 @@
+item,value
+rows (raw),48842
+"duplicate rows, original label spellings",29
+"duplicate rows, after merging label spellings",48
+label spellings in raw data,"<=50K: 24720, <=50K.: 12435, >50K: 7841, >50K.: 3846"
+class distribution (labels merged),"<=50K: 0.761, >50K: 0.239"
+missing values stored as NaN (all columns),2203
+missing values hidden as '?' strings (all columns),4262
+rows with capital-gain == 99999,244
+  ... of which labelled >50K,244

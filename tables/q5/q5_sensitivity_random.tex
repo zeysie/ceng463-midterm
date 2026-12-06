@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{ll}
+\toprule
+model & share\_of\_10000\_random\_weightings \\
+\midrule
+Naive Bayes & 0.477 \\
+Logistic Regression & 0.2796 \\
+Gradient Boosting & 0.1385 \\
+Decision Tree & 0.1049 \\
+Random Forest & 0 \\
+AdaBoost & 0 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{How often each model wins under 10,000 random weight vectors (flat Dirichlet).}
+\label{tab:q5_sensitivity_random}
+\end{table}

@@ -1,0 +1,4 @@
+model,GarageCars,GarageArea
+OLS,0.0181,0.006
+Ridge,0.0134,0.0115
+Lasso,0.0122,0.0107

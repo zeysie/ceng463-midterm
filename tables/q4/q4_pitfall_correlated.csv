@@ -1,0 +1,4 @@
+permuted,macro_f1_drop,std
+marital-status,0.0924,0.0068
+relationship,0.0124,0.0031
+marital-status + relationship (jointly),0.1105,0.008

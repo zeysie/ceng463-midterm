@@ -1,0 +1,4 @@
+model,n_features,n_nonzero,L2_norm,max_abs_coef,largest_5
+OLS,286,286,0.823,0.287,"Functional_infrequent_sklearn (-0.287), MSZoning_C (all) (-0.205), HeatingQC_infrequent_sklearn (-0.203), Exterior2nd_CmentBd (+0.166), Exterior1st_AsbShng (-0.163)"
+Ridge,286,286,0.229,0.087,"OverallQual (+0.087), GrLivArea (+0.065), OverallCond (+0.046), 1stFlrSF (+0.045), YearBuilt (+0.043)"
+Lasso,286,98,0.394,0.247,"Functional_infrequent_sklearn (-0.247), GrLivArea (+0.125), MSZoning_C (all) (-0.117), OverallQual (+0.095), Neighborhood_Crawfor (+0.079)"

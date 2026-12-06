@@ -1,0 +1,10 @@
+,SalePrice ($),log(1+SalePrice)
+mean,180792.069,12.022
+median,160000.0,11.983
+std,79672.344,0.405
+skewness,1.771,0.035
+excess kurtosis,5.496,1.337
+min,12789.0,9.456
+1st percentile,62003.31,11.035
+99th percentile,459347.79,13.038
+max,755000.0,13.534

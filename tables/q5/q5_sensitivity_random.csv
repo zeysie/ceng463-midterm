@@ -1,0 +1,7 @@
+model,share_of_10000_random_weightings
+Naive Bayes,0.477
+Logistic Regression,0.2796
+Gradient Boosting,0.1385
+Decision Tree,0.1049
+Random Forest,0.0
+AdaBoost,0.0

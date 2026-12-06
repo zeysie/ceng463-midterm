@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllllllllll}
+\toprule
+model & cv\_macro\_f1\_mean & cv\_macro\_f1\_std & min\_fold & max\_fold & fold1 & fold2 & fold3 & fold4 & fold5 & mean\_fit\_seconds\_per\_fold \\
+\midrule
+Logistic Regression & 0.7884 & 0.008 & 0.7821 & 0.8 & 0.7843 & 0.7934 & 0.7821 & 0.8 & 0.7821 & 0.0957 \\
+Naive Bayes & 0.7608 & 0.01 & 0.7446 & 0.7718 & 0.7619 & 0.765 & 0.7718 & 0.7608 & 0.7446 & 0.0382 \\
+Decision Tree & 0.7899 & 0.0127 & 0.7691 & 0.8016 & 0.7894 & 0.7909 & 0.8016 & 0.7987 & 0.7691 & 0.0749 \\
+Random Forest & 0.7955 & 0.0132 & 0.7807 & 0.814 & 0.7884 & 0.8033 & 0.7913 & 0.814 & 0.7807 & 3.611 \\
+AdaBoost & 0.8088 & 0.0166 & 0.7856 & 0.8313 & 0.8032 & 0.8104 & 0.8135 & 0.8313 & 0.7856 & 6.379 \\
+Gradient Boosting & 0.8105 & 0.0164 & 0.7938 & 0.833 & 0.7938 & 0.8179 & 0.8128 & 0.833 & 0.7951 & 1.634 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{5-fold stratified CV macro-F1 of the frozen candidates (training part); std over folds (ddof=1).}
+\label{tab:q5_cv_scores}
+\end{table}

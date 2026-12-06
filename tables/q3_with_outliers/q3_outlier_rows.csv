@@ -1,0 +1,6 @@
+row_id,GrLivArea,SaleCondition,OverallQual,SalePrice,action
+1498,5642,Partial,10,160000,kept
+1760,4476,Abnorml,10,745000,kept
+1767,4316,Normal,10,755000,kept
+2180,5095,Partial,10,183850,kept
+2181,4676,Partial,10,184750,kept

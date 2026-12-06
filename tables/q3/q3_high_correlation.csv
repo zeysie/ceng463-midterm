@@ -1,0 +1,5 @@
+feature_1,feature_2,pearson_r,r_with_price_1,r_with_price_2
+GarageCars,GarageArea,0.895,0.651,0.647
+YearBuilt,GarageYrBlt,0.848,0.583,0.547
+GrLivArea,TotRmsAbvGrd,0.814,0.718,0.497
+TotalBsmtSF,1stFlrSF,0.793,0.665,0.644

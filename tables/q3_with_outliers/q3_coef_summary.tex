@@ -1,0 +1,17 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllll}
+\toprule
+model & n\_features & n\_nonzero & L2\_norm & max\_abs\_coef & largest\_5 \\
+\midrule
+OLS & 287 & 287 & 0.667 & 0.175 & MSZoning\_C (all) (-0.175), SaleCondition\_AdjLand (+0.152), Functional\_infrequent\_sklearn (-0.144), MSSubClass\_80 (-0.140), HouseStyle\_SLvl (+0.118) \\
+Ridge & 287 & 287 & 0.325 & 0.075 & Neighborhood\_Crawfor (+0.075), OverallQual (+0.074), SaleCondition\_Abnorml (-0.066), GrLivArea (+0.063), Exterior1st\_BrkFace (+0.057) \\
+Lasso & 287 & 149 & 0.376 & 0.127 & MSZoning\_C (all) (-0.127), GrLivArea (+0.108), Neighborhood\_Crawfor (+0.102), SaleCondition\_Abnorml (-0.097), Neighborhood\_StoneBr (+0.080) \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Coefficient size and sparsity (fitted on training data; log-price scale).}
+\label{tab:q3_coef_summary}
+\end{table}

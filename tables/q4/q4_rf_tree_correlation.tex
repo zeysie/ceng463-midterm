@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllll}
+\toprule
+max\_features & n\_trees & mean\_tree\_correlation & mean\_single\_tree\_macro\_f1 & forest\_macro\_f1 \\
+\midrule
+sqrt & 300 & 0.6855 & 0.7306 & 0.7893 \\
+0.3 & 300 & 0.7591 & 0.7669 & 0.804 \\
+0.6 & 300 & 0.7802 & 0.7731 & 0.7979 \\
+1 & 300 & 0.7862 & 0.7739 & 0.7985 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Bagging vs randomised feature selection: tree correlation and single-tree vs forest macro-F1 (validation).}
+\label{tab:q4_rf_tree_correlation}
+\end{table}

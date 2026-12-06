@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllll}
+\toprule
+dimension & initial\_finding & action\_taken & verification & passed \\
+\midrule
+Duplicate rows & 29 exact duplicates in raw; 23 more after merging labels (52 total) & Dropped before subsampling and splitting & 0 duplicates remain (48,790 rows) & True \\
+Label spellings & 4 distinct target values in raw (trailing-dot variants) & Stripped whitespace and trailing dot & 2 distinct values: <=50K, >50K & True \\
+Missing values & raw: workclass 2799 rows (5.73\%: 963 NaN + 1836 '?'); occupation 2809 rows (5.75\%: 966 NaN + 1843 '?'); native-country 857 rows (1.75\%: 274 NaN + 583 '?') & '?' converted to NaN; median (numeric) / most-frequent (categorical) imputation, fitted on training data only & NaN after transform: train 0, validation 0; '?' left in training X: 0 & True \\
+Class balance & positive-class share 0.239 after cleaning (imbalanced) & Stratified subsample and stratified 60/20/20 split & positive rate: train 0.2393, validation 0.2395, test 0.2395; max deviation from subsample 0.0001 & True \\
+Dropped columns & education and education-num one-to-one: True; fnlwgt is a census weight & Dropped: education, fnlwgt (rationale in report) & dropped columns still in X: 0; target in X: False & True \\
+Unseen categories & 2 validation category level(s) not seen in training (occupation=Armed-Forces, native-country=Honduras) & OneHotEncoder with handle\_unknown=ignore (unseen level becomes all zeros) & transform of validation ran without error & True \\
+Split integrity & A row must belong to exactly one part; test part kept separate & Single stratified split, seed 30: 6,000 / 2,000 / 2,000 & rows shared between parts: 0; parts cover the subsample exactly: True & True \\
+\bottomrule
+\end{tabular}%
+}
+\caption{End-to-end audit log: finding, action and computed verification per issue.}
+\label{tab:audit_log}
+\end{table}

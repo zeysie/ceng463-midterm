@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lllll}
+\toprule
+model & train\_RMSE & val\_MAE & val\_RMSE & val\_R2 \\
+\midrule
+Dummy (mean) & 77830 & 58993 & 81969 & -0 \\
+OLS & 16669 & 13141 & 19114 & 0.946 \\
+Ridge & 16726 & 13013 & 18869 & 0.947 \\
+Lasso & 18381 & 13497 & 20017 & 0.94 \\
+Random forest & 11465 & 15649 & 25345 & 0.904 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Initial fit with untuned regularisation (Ridge alpha=1, Lasso alpha=0.001); errors in dollars.}
+\label{tab:q3_initial_models}
+\end{table}

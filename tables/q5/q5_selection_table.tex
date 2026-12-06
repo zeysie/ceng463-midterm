@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllllll}
+\toprule
+index & performance & robustness & interpretability & cost & complexity & weighted\_score & rank \\
+\midrule
+Logistic Regression & 0.555 & 0.129 & 0.75 & 0.92 & 1 & 0.598 & 2 \\
+Naive Bayes & 0 & 1 & 0.5 & 1 & 1 & 0.525 & 4 \\
+Decision Tree & 0.586 & 0 & 1 & 0.916 & 0 & 0.522 & 5 \\
+Random Forest & 0.698 & 0.262 & 0.25 & 0.183 & 0.5 & 0.447 & 6 \\
+AdaBoost & 0.966 & 0.653 & 0 & 0 & 0.5 & 0.567 & 3 \\
+Gradient Boosting & 1 & 0.697 & 0 & 0.447 & 0.5 & 0.656 & 1 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Min-max normalised criteria (1 = best) and weighted score, base weights performance 0.40, robustness 0.20, interpretability 0.15, cost 0.15, complexity 0.10.}
+\label{tab:q5_selection_table}
+\end{table}

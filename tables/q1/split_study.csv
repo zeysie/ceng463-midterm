@@ -1,0 +1,7 @@
+test_size,n_test,method,mean_dev,max_dev
+0.01,100,random,0.03166,0.1006
+0.01,100,stratified,0.0006,0.0006
+0.05,500,random,0.01556,0.0566
+0.05,500,stratified,0.0006,0.0006
+0.2,2000,random,0.00698,0.0266
+0.2,2000,stratified,0.0001,0.0001

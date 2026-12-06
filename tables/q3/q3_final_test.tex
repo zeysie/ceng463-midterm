@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llll}
+\toprule
+model & MAE & RMSE & R2 \\
+\midrule
+Dummy (mean) & 57503 & 77156 & -0 \\
+OLS & 13177 & 19490 & 0.936 \\
+Ridge & 13212 & 19636 & 0.935 \\
+Lasso & 13175 & 19511 & 0.936 \\
+Random forest & 15563 & 25024 & 0.895 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Final test metrics (n=585), evaluated once.}
+\label{tab:q3_final_test}
+\end{table}

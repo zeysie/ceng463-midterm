@@ -1,0 +1,8 @@
+item,value
+rows analysed,2925
+documented outliers (GrLivArea > 4000): removed before splitting,5
+columns (excl. target),79
+numeric predictors,35
+categorical predictors,44
+duplicate rows,0
+missing target values,0

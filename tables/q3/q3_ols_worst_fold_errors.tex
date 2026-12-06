@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llllllll}
+\toprule
+row\_id & GrLivArea & OverallQual & Neighborhood & SaleCondition & actual & predicted & error \\
+\midrule
+956 & 2036 & 7 & Timber & Normal & 375000 & 842955 & -467955 \\
+2115 & 2144 & 6 & ClearCr & Normal & 277000 & 563559 & -286559 \\
+1182 & 2944 & 9 & Veenker & Family & 150000 & 344286 & -194286 \\
+2071 & 1824 & 7 & ClearCr & Normal & 302000 & 461723 & -159723 \\
+136 & 2207 & 7 & NAmes & Normal & 180000 & 272234 & -92234 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Five largest absolute errors (dollars) in the worst CV fold of the full OLS model.}
+\label{tab:q3_ols_worst_fold_errors}
+\end{table}

@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\small
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lll}
+\toprule
+train\_size & train\_RMSE & cv\_val\_RMSE \\
+\midrule
+140 & 6078 & 134123 \\
+320 & 13265 & 33172 \\
+501 & 14813 & 28908 \\
+681 & 15715 & 28418 \\
+862 & 16099 & 27320 \\
+1042 & 16078 & 27637 \\
+1223 & 16224 & 23504 \\
+1404 & 16393 & 23743 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{OLS learning curve: mean training and 5-fold validation RMSE (dollars) by training size.}
+\label{tab:q3_learning_curve_ols}
+\end{table}

@@ -18,7 +18,8 @@ from sklearn.feature_selection import SelectKBest, f_regression
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import Lasso, LinearRegression, Ridge
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
-from sklearn.model_selection import (GridSearchCV, KFold, learning_curve,
+from sklearn.base import clone
+from sklearn.model_selection import (GridSearchCV, KFold, cross_val_score, learning_curve,
                                      train_test_split, validation_curve)
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
@@ -277,6 +278,26 @@ def q3c_complexity(s):
                                    train_sizes=np.linspace(0.1, 1.0, 8), cv=CV, scoring=SCORING,
                                    n_jobs=-1, shuffle=True, random_state=SEED)
     _plot_curve(sizes, tr, va, "training examples", "Learning curve: OLS", "q3_learning_curve_ols.png")
+    lc = pd.DataFrame({"train_size": sizes, "train_RMSE": -tr.mean(axis=1), "cv_val_RMSE": -va.mean(axis=1)}).round(0)
+    save_table(lc, "q3_learning_curve_ols", "OLS learning curve: mean training and 5-fold validation RMSE (dollars) by training size.")
+    print("\n=== Q3c: OLS learning curve ===\n", lc.to_string(index=False))
+
+    # fold-by-fold CV RMSE of the full OLS model (shows whether the mean is driven by one fold) and the
+    # largest errors in its worst fold
+    ols = make_model(X, LinearRegression())
+    fold_rmse = -cross_val_score(ols, X, y, cv=CV, scoring=SCORING, n_jobs=-1)
+    ft = pd.DataFrame({"fold": np.arange(1, len(fold_rmse) + 1), "OLS_CV_RMSE": fold_rmse}).round(0)
+    save_table(ft, "q3_ols_cv_folds", "Full OLS model: RMSE (dollars) of each of the five CV folds on the training part.")
+    print("\n=== Q3c: OLS CV RMSE per fold ===\n", ft.to_string(index=False))
+    tr_idx, va_idx = list(CV.split(X, y))[int(np.argmax(fold_rmse))]
+    pred = clone(ols).fit(X.iloc[tr_idx], y.iloc[tr_idx]).predict(X.iloc[va_idx])
+    worst = X.iloc[va_idx][["GrLivArea", "OverallQual", "Neighborhood", "SaleCondition"]].copy()
+    worst["actual"], worst["predicted"] = y.iloc[va_idx].values, pred
+    worst["error"] = worst["actual"] - worst["predicted"]
+    worst = worst.reindex(worst["error"].abs().sort_values(ascending=False).index).head(5).round(0)
+    save_table(worst.rename_axis("row_id").reset_index(), "q3_ols_worst_fold_errors",
+               "Five largest absolute errors (dollars) in the worst CV fold of the full OLS model.")
+    print("\n=== Q3c: largest errors in the worst fold ===\n", worst.to_string())
     return n_feat
 
 

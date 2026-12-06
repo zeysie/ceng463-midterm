@@ -302,7 +302,7 @@ def q1e_audit_log(raw, cleaned, df_sub, s, max_rate_dev=0.005):
     removed = len(raw) - len(cleaned)
     left = int(cleaned.duplicated().sum())
     add("Duplicate rows",
-        f"{exact} exact duplicates in raw; {removed - exact} more after merging labels "
+        f"{exact} exact duplicates in raw; {removed - exact} more after merging labels and converting '?' to NaN "
         f"({removed} total)",
         "Dropped before subsampling and splitting",
         f"{left} duplicates remain ({len(cleaned):,} rows)",
